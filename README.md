@@ -51,7 +51,7 @@
   <tbody>
     <tr>
       <td align="center">🟢 Easy</td>
-      <td align="center">1</td>
+      <td align="center">2</td>
       <td align="center">In Progress</td>
     </tr>
     <tr>
@@ -66,7 +66,7 @@
     </tr>
     <tr>
       <td align="center"><b>Total</b></td>
-      <td align="center"><b>0</b></td>
+      <td align="center"><b>2</b></td>
       <td align="center"><b>🚀 Growing Daily</b></td>
     </tr>
   </tbody>

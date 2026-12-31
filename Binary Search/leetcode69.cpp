@@ -1,3 +1,8 @@
+// Problem: Sqrt(x)
+// Difficulty: Easy
+// Topics: Math, Binary Search
+// LeetCode: https://leetcode.com/problems/sqrtx/
+// Solved: 2026-12-31
 #include<iostream>
 using namespace std;
 int mySqrt(int x) {

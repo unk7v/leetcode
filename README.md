@@ -1,235 +1,159 @@
-<!-- ==================== HEADER ==================== -->
 <div align="center">
-  <h1>💻 LeetCode & DSA Practice (C++)</h1>
+  <h1>💻 LeetCode Practice in C++</h1>
+  <p><strong>My Data Structures &amp; Algorithms learning journey, one problem at a time.</strong></p>
+
   <p>
-    <strong>Documenting my Data Structures & Algorithms journey in C++ — one problem at a time.</strong>
+    <a href="https://leetcode.com/u/unk7v/">
+      <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode Profile" />
+    </a>
+    <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/Focus-DSA-FF6F00?style=for-the-badge" alt="DSA" />
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/Focus-DSA-FF6F00?style=for-the-badge" alt="DSA" />
-    <img src="https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-    <img src="https://img.shields.io/badge/Status-Learning%20Daily-2EA44F?style=for-the-badge" alt="Active" />
+    Practicing problem-solving and recording my progress as I learn C++ and DSA.
   </p>
 </div>
 
 <hr />
 
-<!-- ==================== ABOUT ==================== -->
-<h2>📌 About This Repository</h2>
+<h2>👨‍💻 About This Repository</h2>
+
 <p>
-  This repository is a personal collection of <b>LeetCode</b> problems I solve while learning
-  <b>Data Structures &amp; Algorithms (DSA)</b> in <b>C++</b>. I use it to track my consistency,
-  revise tricky problems, and see how my problem-solving skills improve over time.
+  This repository contains my C++ solutions to LeetCode problems. I use it to practice
+  Data Structures &amp; Algorithms, review different problem-solving approaches, and track
+  my progress as I learn.
 </p>
 
-<blockquote>
-  <p>
-    <i>"Focus on understanding the logic and learning from every mistake — not just memorizing solutions."</i>
-  </p>
-</blockquote>
+<p>
+  The dashboard and problem list below are generated from the solution files in the
+  <code>solutions/</code> folder.
+</p>
 
-<!-- ==================== GOALS ==================== -->
-<h2>🎯 Goals</h2>
-<ul>
-  <li>Build strong problem-solving fundamentals using <b>C++ &amp; STL</b></li>
-  <li>Practice consistently: start with <b>Easy</b>, move to <b>Medium</b>, and tackle <b>Hard</b> problems gradually</li>
-  <li>Improve <b>Time &amp; Space Complexity</b> analysis for each solution</li>
-  <li>Revisit older solutions and write cleaner, optimized code</li>
-</ul>
+<h2>📊 Progress Dashboard</h2>
 
-<!-- ==================== PROGRESS SUMMARY ==================== -->
-<h2>📊 Progress Tracker</h2>
+<!-- AUTO_STATS_START -->
+<p align="center"><sub>Last updated: 2026-12-31 20:41 IST</sub></p>
+
 <table>
   <thead>
     <tr>
-      <th align="center">Difficulty</th>
-      <th align="center">Solved</th>
-      <th align="center">Status</th>
+      <th align="center">Total Solved</th>
+      <th align="center">🟢 Easy</th>
+      <th align="center">🟡 Medium</th>
+      <th align="center">🔴 Hard</th>
+      <th align="center">Solved Today</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">🟢 Easy</td>
-      <td align="center">2</td>
-      <td align="center">In Progress</td>
-    </tr>
-    <tr>
-      <td align="center">🟡 Medium</td>
-      <td align="center">0</td>
-      <td align="center">Planned</td>
-    </tr>
-    <tr>
-      <td align="center">🔴 Hard</td>
-      <td align="center">0</td>
-      <td align="center">Planned</td>
-    </tr>
-    <tr>
-      <td align="center"><b>Total</b></td>
       <td align="center"><b>2</b></td>
-      <td align="center"><b>🚀 Growing Daily</b></td>
+      <td align="center">2</td>
+      <td align="center">0</td>
+      <td align="center">0</td>
+      <td align="center"><b>2</b></td>
     </tr>
   </tbody>
 </table>
 
-<!-- ==================== SOLVED PROBLEMS ==================== -->
+<p align="center"><sub>Today's count uses the Solved date in each solution file.</sub></p>
+<!-- AUTO_STATS_END -->
+
+<h2>📚 Problems by Topic</h2>
+
+<p>A problem may have more than one topic, so topic counts can add up to more than the total number of problems.</p>
+
+<!-- AUTO_TOPICS_START -->
+<table>
+  <thead>
+    <tr>
+      <th align="left">Topic</th>
+      <th align="center">Problems</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Binary Search</td><td align="center">2</td></tr>
+<tr><td>Array</td><td align="center">1</td></tr>
+<tr><td>Math</td><td align="center">1</td></tr>
+  </tbody>
+</table>
+<!-- AUTO_TOPICS_END -->
+
 <h2>🧩 Solved Problems</h2>
 
-<details open>
-  <summary><b>📂 Arrays &amp; Hashing</b></summary>
-  <br />
-  <table>
-    <thead>
-      <tr>
-        <th align="center">#</th>
-        <th align="left">Problem</th>
-        <th align="center">Difficulty</th>
-        <th align="center">Time / Space</th>
-        <th align="center">Solution</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center">0001</td>
-        <td align="left">
-          <a href="https://leetcode.com/problems/two-sum/">Two Sum</a>
-        </td>
-        <td align="center">🟢 Easy</td>
-        <td align="center"><code>O(n) / O(n)</code></td>
-        <td align="center">
-          <a href="./Arrays/0001_two_sum.cpp">C++ Code</a>
-        </td>
-      </tr>
-      <!-- Copy this <tr> ... </tr> block to add more problems -->
-    </tbody>
-  </table>
-</details>
+<!-- AUTO_PROBLEMS_START -->
+<table>
+  <thead>
+    <tr>
+      <th align="center">#</th>
+      <th align="left">Problem</th>
+      <th align="center">Difficulty</th>
+      <th align="left">Topics</th>
+      <th align="center">Solved</th>
+      <th align="center">Solution</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
+<tr><td align="center">2</td><td>35. Search Insert Position</td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
+  </tbody>
+</table>
+<!-- AUTO_PROBLEMS_END -->
 
-<br />
+<h2>➕ How to Add a Problem</h2>
 
-<details>
-  <summary><b>📂 Strings</b></summary>
-  <br />
-  <table>
-    <thead>
-      <tr>
-        <th align="center">#</th>
-        <th align="left">Problem</th>
-        <th align="center">Difficulty</th>
-        <th align="center">Time / Space</th>
-        <th align="center">Solution</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center">—</td>
-        <td align="left"><i>Add your first Strings problem here</i></td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+<ol>
+  <li>Create one <code>.cpp</code> file for the problem inside the <code>solutions/</code> folder.</li>
+  <li>Add the following information at the top of the file. Replace the example details with the problem’s details and the date you solved it.</li>
+  <li>Save and push the file to GitHub. The GitHub Action will update this README.</li>
+</ol>
 
-<br />
+<pre><code>// Problem: Two Sum
+// Difficulty: Easy
+// Topics: Array, Hash Table
+// LeetCode: https://leetcode.com/problems/two-sum/
+// Solved: YYYY-MM-DD
 
-<details>
-  <summary><b>📂 Searching &amp; Sorting</b></summary>
-  <br />
-  <table>
-    <thead>
-      <tr>
-        <th align="center">#</th>
-        <th align="left">Problem</th>
-        <th align="center">Difficulty</th>
-        <th align="center">Time / Space</th>
-        <th align="center">Solution</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center">—</td>
-        <td align="left"><i>Add your first Searching &amp; Sorting problem here</i></td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+// Your C++ solution goes below
+</code></pre>
 
-<br />
+<p>
+  Use <code>Easy</code>, <code>Medium</code>, or <code>Hard</code> for difficulty.
+  Write the solved date as <code>YYYY-MM-DD</code>. You can add multiple comma-separated
+  topics, such as <code>Array, Binary Search</code>.
+</p>
 
-<details>
-  <summary><b>📂 Recursion, Linked Lists, Stacks &amp; Queues</b></summary>
-  <br />
-  <table>
-    <thead>
-      <tr>
-        <th align="center">#</th>
-        <th align="left">Problem</th>
-        <th align="center">Difficulty</th>
-        <th align="center">Time / Space</th>
-        <th align="center">Solution</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center">—</td>
-        <td align="left"><i>Coming soon...</i></td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-        <td align="center">—</td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+<h2>🗂️ Suggested Folder Structure</h2>
 
-<br />
-
-<!-- ==================== FOLDER STRUCTURE ==================== -->
-<h2>🗂️ Folder Structure</h2>
-<pre><code>LeetCode-CPP/
-├── Arrays/
-│   └── 0001_two_sum.cpp
-├── Strings/
-├── Searching-and-Sorting/
-├── Linked-List/
+<pre><code>leetcode-cpp/
+├── solutions/
+│   ├── arrays/
+│   │   └── two-sum.cpp
+│   └── strings/
+├── scripts/
+│   └── update_readme.py
+├── .github/
+│   └── workflows/
+│       └── update-readme.yml
 └── README.md</code></pre>
 
-<!-- ==================== HOW TO RUN ==================== -->
-<h2>⚙️ How to Run a Solution Locally</h2>
-<p>Most LeetCode files only contain the <code>class Solution</code> code. If a file includes a <code>main()</code> function, compile and run it using:</p>
-<pre><code>g++ -std=c++17 path/to/solution.cpp -o solution
-./solution</code></pre>
-
-<!-- ==================== NOTE ==================== -->
 <h2>📝 Note</h2>
+
 <p>
-  These are my personal learning solutions. Some early implementations may be beginner-friendly
-  rather than optimal as I continue learning new patterns and optimizing my code.
+  This is a personal learning repository. I’m focusing on understanding each problem,
+  learning from mistakes, and improving my solutions over time.
 </p>
 
 <hr />
 
-<!-- ==================== AUTHOR & CONNECT ==================== -->
 <div align="center">
-  <h3>👨‍💻 Author</h3>
   <p>
     <b>Dheeraj Kumar Shah</b><br />
     Computer Science Student at DU SOL | Learning C++ &amp; DSA
   </p>
   <p>
-    <a href="https://github.com/unk7v">
-      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://www.linkedin.com/in/unk7v/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://leetcode.com/u/unk7v/">
-      <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-    </a>
+    <a href="https://github.com/unk7v">GitHub</a> |
+    <a href="https://leetcode.com/u/unk7v/">LeetCode</a>
   </p>
-  <p><sub>⭐ If you find this helpful or are learning DSA too, feel free to star the repo and connect!</sub></p>
+  <p><i>Learning, solving, and improving one problem at a time. 🚀</i></p>
 </div>

@@ -1,3 +1,8 @@
+// Problem: 35. Search Insert Position
+// Difficulty: Easy
+// Topics: Array, Binary Search
+// LeetCode:leetcode.com 
+// Solved:2026-12-31 
 #include<iostream>
 #include<vector>
 using namespace std;

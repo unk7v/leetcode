@@ -1,4 +1,4 @@
-// Problem: 35. Search Insert Position
+// Problem: Search Insert Position
 // Difficulty: Easy
 // Topics: Array, Binary Search
 // LeetCode:leetcode.com 

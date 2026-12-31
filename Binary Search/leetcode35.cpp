@@ -1,7 +1,7 @@
 // Problem: Search Insert Position
 // Difficulty: Easy
 // Topics: Array, Binary Search
-// LeetCode:leetcode.com 
+// LeetCode:https://leetcode.com/problems/search-insert-position/
 // Solved:2026-12-31 
 #include<iostream>
 #include<vector>

@@ -33,7 +33,7 @@
 <h2>📊 Progress Dashboard</h2>
 
 <!-- AUTO_STATS_START -->
-<p align="center"><sub>Last updated: 2026-12-31 21:16 IST</sub></p>
+<p align="center"><sub>Last updated: 2026-12-31 21:18 IST</sub></p>
 
 <table>
   <thead>
@@ -97,7 +97,7 @@
   </thead>
   <tbody>
     <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
-<tr><td align="center">2</td><td>Search Insert Position</td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
 <tr><td align="center">3</td><td><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></td><td align="center">🟢 Easy</td><td>Array, String, Trie</td><td align="center">2026-12-31</td><td align="center"><a href="Array/leetcode14.cpp">View code</a></td></tr>
   </tbody>
 </table>

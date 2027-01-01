@@ -33,7 +33,7 @@
 <h2>📊 Progress Dashboard</h2>
 
 <!-- AUTO_STATS_START -->
-<p align="center"><sub>Last updated: 2026-12-31 21:18 IST</sub></p>
+<p align="center"><sub>Last updated: 2027-01-01 11:41 IST</sub></p>
 
 <table>
   <thead>
@@ -47,11 +47,11 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><b>3</b></td>
+      <td align="center"><b>4</b></td>
       <td align="center">3</td>
+      <td align="center">1</td>
       <td align="center">0</td>
-      <td align="center">0</td>
-      <td align="center"><b>3</b></td>
+      <td align="center"><b>1</b></td>
     </tr>
   </tbody>
 </table>
@@ -72,8 +72,8 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>Array</td><td align="center">2</td></tr>
-<tr><td>Binary Search</td><td align="center">2</td></tr>
+    <tr><td>Array</td><td align="center">3</td></tr>
+<tr><td>Binary search</td><td align="center">3</td></tr>
 <tr><td>Math</td><td align="center">1</td></tr>
 <tr><td>String</td><td align="center">1</td></tr>
 <tr><td>Trie</td><td align="center">1</td></tr>
@@ -96,9 +96,10 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></td><td align="center">🟢 Easy</td><td>Array, String, Trie</td><td align="center">2026-12-31</td><td align="center"><a href="Array/leetcode14.cpp">View code</a></td></tr>
+    <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/">Search in Rotated Sorted Array</a></td><td align="center">🟡 Medium</td><td>Array, Binary search</td><td align="center">2027-01-01</td><td align="center"><a href="Binary%20Search/leetcode33.cpp">View code</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></td><td align="center">🟢 Easy</td><td>Array, String, Trie</td><td align="center">2026-12-31</td><td align="center"><a href="Array/leetcode14.cpp">View code</a></td></tr>
   </tbody>
 </table>
 <!-- AUTO_PROBLEMS_END -->
@@ -152,7 +153,7 @@
 <div align="center">
   <p>
     <b>Dheeraj Kumar Shah</b><br />
-    Computer Science Student at DU SOL | Learning C++ &amp; DSA
+    Computer Science Student | Learning C++ &amp; DSA
   </p>
   <p>
     <a href="https://github.com/unk7v">GitHub</a> |

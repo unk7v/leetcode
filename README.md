@@ -113,11 +113,11 @@
   <li>Save and push the file to GitHub. The GitHub Action will update this README.</li>
 </ol>
 
-<pre><code>// Problem: Two Sum
-// Difficulty: Easy
-// Topics: Array, Hash Table
-// LeetCode: https://leetcode.com/problems/two-sum/
-// Solved: YYYY-MM-DD
+<pre><code>// Problem: 
+// Difficulty: 
+// Topics: 
+// LeetCode: 
+// Solved: 
 
 // Your C++ solution goes below
 </code></pre>

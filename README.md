@@ -33,11 +33,7 @@
 <h2>📊 Progress Dashboard</h2>
 
 <!-- AUTO_STATS_START -->
-<<<<<<< HEAD
-<p align="center"><sub>Last updated: 2027-01-01 17:38 IST</sub></p>
-=======
-<p align="center"><sub>Last updated: 2027-01-01 17:39 IST</sub></p>
->>>>>>> 0d8a2f0ea133dd83c5f286ca2c28cc18dbe92490
+<p align="center"><sub>Last updated: 2027-01-01 19:18 IST</sub></p>
 
 <table>
   <thead>
@@ -51,11 +47,11 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><b>7</b></td>
-      <td align="center">5</td>
+      <td align="center"><b>8</b></td>
+      <td align="center">6</td>
       <td align="center">2</td>
       <td align="center">0</td>
-      <td align="center"><b>4</b></td>
+      <td align="center"><b>5</b></td>
     </tr>
   </tbody>
 </table>
@@ -76,11 +72,11 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>Array</td><td align="center">4</td></tr>
+    <tr><td>Array</td><td align="center">5</td></tr>
 <tr><td>Binary search</td><td align="center">3</td></tr>
+<tr><td>Hash Table</td><td align="center">2</td></tr>
 <tr><td>math</td><td align="center">2</td></tr>
 <tr><td>String</td><td align="center">2</td></tr>
-<tr><td>Hash Table</td><td align="center">1</td></tr>
 <tr><td>Sorting</td><td align="center">1</td></tr>
 <tr><td>Trie</td><td align="center">1</td></tr>
 <tr><td>Two Pointers</td><td align="center">1</td></tr>
@@ -103,13 +99,14 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/">Search in Rotated Sorted Array</a></td><td align="center">🟡 Medium</td><td>Array, Binary search</td><td align="center">2027-01-01</td><td align="center"><a href="Binary%20Search/leetcode33.cpp">View code</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/reverse-string/">Reverse String</a></td><td align="center">🟢 Easy</td><td>Two Pointers, String</td><td align="center">2027-01-01</td><td align="center"><a href="String/leetcode344.cpp">View code</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/reverse-integer/">Reverse Integer</a></td><td align="center">🟡 Medium</td><td>math</td><td align="center">2027-01-01</td><td align="center"><a href="math/leetcode7.cpp">View code</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/contains-duplicate">Contains Duplicate</a></td><td align="center">🟢 Easy</td><td>Array, Hash Table, Sorting</td><td align="center">2027-01-01</td><td align="center"><a href="Sorting/leetcode217.cpp">View code</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
-<tr><td align="center">6</td><td><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
-<tr><td align="center">7</td><td><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></td><td align="center">🟢 Easy</td><td>Array, String, Trie</td><td align="center">2026-12-31</td><td align="center"><a href="Array/leetcode14.cpp">View code</a></td></tr>
+    <tr><td align="center">1</td><td><a href="https://leetcode.com/problems/two-sum/">Two Sum</a></td><td align="center">🟢 Easy</td><td>Array, Hash Table</td><td align="center">2027-01-01</td><td align="center"><a href="Array/leetcode1.cpp">View code</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/">Search in Rotated Sorted Array</a></td><td align="center">🟡 Medium</td><td>Array, Binary search</td><td align="center">2027-01-01</td><td align="center"><a href="Binary%20Search/leetcode33.cpp">View code</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/reverse-string/">Reverse String</a></td><td align="center">🟢 Easy</td><td>Two Pointers, String</td><td align="center">2027-01-01</td><td align="center"><a href="String/leetcode344.cpp">View code</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/reverse-integer/">Reverse Integer</a></td><td align="center">🟡 Medium</td><td>math</td><td align="center">2027-01-01</td><td align="center"><a href="math/leetcode7.cpp">View code</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/contains-duplicate">Contains Duplicate</a></td><td align="center">🟢 Easy</td><td>Array, Hash Table, Sorting</td><td align="center">2027-01-01</td><td align="center"><a href="Sorting/leetcode217.cpp">View code</a></td></tr>
+<tr><td align="center">6</td><td><a href="https://leetcode.com/problems/sqrtx/">Sqrt(x)</a></td><td align="center">🟢 Easy</td><td>Math, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode69.cpp">View code</a></td></tr>
+<tr><td align="center">7</td><td><a href="https://leetcode.com/problems/search-insert-position/">Search Insert Position</a></td><td align="center">🟢 Easy</td><td>Array, Binary Search</td><td align="center">2026-12-31</td><td align="center"><a href="Binary%20Search/leetcode35.cpp">View code</a></td></tr>
+<tr><td align="center">8</td><td><a href="https://leetcode.com/problems/longest-common-prefix/">Longest Common Prefix</a></td><td align="center">🟢 Easy</td><td>Array, String, Trie</td><td align="center">2026-12-31</td><td align="center"><a href="Array/leetcode14.cpp">View code</a></td></tr>
   </tbody>
 </table>
 <!-- AUTO_PROBLEMS_END -->

@@ -33,7 +33,11 @@
 <h2>📊 Progress Dashboard</h2>
 
 <!-- AUTO_STATS_START -->
+<<<<<<< HEAD
 <p align="center"><sub>Last updated: 2027-01-01 16:09 IST</sub></p>
+=======
+<p align="center"><sub>Last updated: 2027-01-01 16:07 IST</sub></p>
+>>>>>>> 0835ea9a885157b287153884a548951e9f0ecd80
 
 <table>
   <thead>
@@ -115,11 +119,11 @@
   <li>Save and push the file to GitHub. The GitHub Action will update this README.</li>
 </ol>
 
-<pre><code>// Problem: Two Sum
-// Difficulty: Easy
-// Topics: Array, Hash Table
-// LeetCode: https://leetcode.com/problems/two-sum/
-// Solved: YYYY-MM-DD
+<pre><code>// Problem: 
+// Difficulty: 
+// Topics: 
+// LeetCode: 
+// Solved: 
 
 // Your C++ solution goes below
 </code></pre>

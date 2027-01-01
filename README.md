@@ -152,7 +152,7 @@
 <div align="center">
   <p>
     <b>Dheeraj Kumar Shah</b><br />
-    Computer Science Student at DU SOL | Learning C++ &amp; DSA
+    Computer Science Student | Learning C++ &amp; DSA
   </p>
   <p>
     <a href="https://github.com/unk7v">GitHub</a> |
